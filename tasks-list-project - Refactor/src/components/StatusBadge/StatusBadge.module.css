@@ -1,0 +1,21 @@
+.StatusBadge {
+    max-width: fit-content;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+.TODO_style {
+    background-color: #f87171;
+    color: #312e81;
+}
+
+.IN_PROGRESS_style {
+    background-color: #facc15;
+    color: #78350f;
+}
+
+.COMPLETED_style {
+    background-color: #86efac;
+    color: #064e3b;
+}

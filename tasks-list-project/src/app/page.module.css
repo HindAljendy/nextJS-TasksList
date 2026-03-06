@@ -1,0 +1,77 @@
+.HomePage h1 {
+    font-size: 2.25rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.HomePage .contentHome {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 80px;
+}
+
+.HomePage .contentHome a {
+    background-color: #81e6d9;
+    text-decoration: none;
+    color: #000000;
+    padding: 0.25rem 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 0.125rem;
+    transition: background-color 0.3s;
+}
+
+.HomePage .contentHome a:hover {
+    background-color: #63b3ed;
+}
+
+/* Table */
+.HomePage table {
+    width: 80%;
+    margin:  0 auto;
+    border-collapse: collapse;
+    text-align: left;
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #d1d5db;
+}
+
+.HomePage table thead {
+    border-top: 3px solid #d1d5db;
+    border-bottom: 3px solid #d1d5db;
+}
+
+.HomePage table thead th {
+    padding: 12px;
+    text-align: left;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.HomePage table tbody tr {
+    border-bottom: 1px solid #6b7280;
+}
+
+.HomePage table tbody tr td {
+    padding: 16px;
+    text-align: left;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.HomePage table tbody .edit_Btn {
+    background-color: #2563eb;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+.HomePage table tbody .edit_Btn:hover {
+    background-color: #1e40af;
+}
